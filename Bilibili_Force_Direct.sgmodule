@@ -1,0 +1,11 @@
+#!name=Bilibili Force Direct
+#!desc=Force Bilibili-related traffic to use DIRECT before managed profile rules.
+
+[Rule]
+DOMAIN,app.bilibili.com,DIRECT
+DOMAIN-SUFFIX,bilibili.com,DIRECT
+DOMAIN-SUFFIX,hdslb.com,DIRECT
+DOMAIN-SUFFIX,b23.tv,DIRECT
+DOMAIN-SUFFIX,bilivideo.com,DIRECT
+DOMAIN-SUFFIX,bilibili.cn,DIRECT
+DOMAIN-SUFFIX,bilibili.net,DIRECT
